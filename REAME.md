@@ -1,0 +1,16 @@
+Creating Computer Vision
+    - Using openCV
+    - Reading and Writing image
+    - Resizing an image
+    - Perform morphological operations
+    - Flipping image using flip method concept
+    - Resize an image with aspect ratio 
+    - Adding shapes and text to image
+    - Shifting an image
+    - Rotating an image
+    - Thresholding an image
+    - Using bilateral filter
+    - Using edge detection
+    - reading a video
+    - writing a video
+    - accessing a webcam
